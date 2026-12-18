@@ -18,10 +18,10 @@ H20問03 / R01問04 /
 <アンペアの周回積分の法則>
 https://detail-infomation.com/amperes-circuital-integral-law/
 - 環状ソレノイド内部
-- コイルの巻数 N [回]
-- 電流 I [A]
-- 磁路の平均長 l [m]
-- 磁界の強さ H [A/m]
+- コイルの巻数 $N [回]$
+- 電流 $I [A]$
+- 磁路の平均長 $l [m]$
+- 磁界の強さ $H [A/m]$
 
 $NI = Hl$
 
