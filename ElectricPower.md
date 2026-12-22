@@ -60,10 +60,10 @@ https://denjoforest.com/category/electricity/power-generation
 → 単位時間当たりの風のエネルギー(≒出力)： $P = 1/2mv^2 = 1/2ρAv^3 [W]$
 
 ## 変電
-Y-Y結線
-Y-Δ結線
-V結線
-100分率インピーダンス
+- Y-Y結線
+- Y-Δ結線
+- V結線
+- 100分率インピーダンス
 
 ## 送電
 電圧降下＝電路の抵抗×電流
